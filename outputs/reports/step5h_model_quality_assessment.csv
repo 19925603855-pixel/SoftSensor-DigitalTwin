@@ -1,0 +1,4 @@
+target,best_model_type,r2,mae,rmse,quality_label,allowed_for_inverse_design,interpretation
+compression_ratio,RandomForestRegressor,-0.0167296085912493,0.0204384702047402,0.0275494477648383,unusable_for_inverse_design,False,compression_ratio surrogate performs worse than a baseline mean predictor (R2=-0.017); not reliable for inverse-design decisions.
+capacitance_change_percent,RandomForestRegressor,-1.773451325158788,3.5766843032929034,4.99124529214435,unusable_for_inverse_design,False,capacitance_change_percent surrogate performs worse than a baseline mean predictor (R2=-1.773); not reliable for inverse-design decisions.
+sensitivity_percent_per_kPa,RandomForestRegressor,0.9145084785761304,0.0721217654626828,0.1182184034155943,high_quality,True,sensitivity_percent_per_kPa surrogate has strong held-out performance for a demo dataset (R2=0.915); usable for conservative screening only.

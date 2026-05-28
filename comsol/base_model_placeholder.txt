@@ -1,0 +1,6 @@
+Placeholder for a future manually verified COMSOL model file:
+
+    base_model.mph
+
+No COMSOL model or simulation output is provided in Step 1.
+The model should be created and checked manually before any automation is implemented.

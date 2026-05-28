@@ -1,0 +1,11 @@
+rank,E_kPa,thickness_um,pressure_kPa,poisson_ratio,dielectric_constant,predicted_compression_ratio,predicted_capacitance_change_percent,predicted_sensitivity_percent_per_kPa,design_score,recommendation_note
+1,50.0,300.0,1.0,0.45,2.5,0.06310499819275034,11.312951656539383,1.2231073892870743,0.7935351114746041,conservative compression regime; requires COMSOL verification
+2,50.0,300.0,5.0,0.45,2.5,0.06310499819275034,11.312951656539383,1.2231073892870743,0.7935351114746041,conservative compression regime; requires COMSOL verification
+3,75.0,300.0,1.0,0.45,2.5,0.06310499819275034,11.312951656539383,1.2231073892870743,0.7935351114746041,conservative compression regime; requires COMSOL verification
+4,75.0,300.0,5.0,0.45,2.5,0.06310499819275034,11.312951656539383,1.2231073892870743,0.7935351114746041,conservative compression regime; requires COMSOL verification
+5,50.0,400.0,5.0,0.45,2.5,0.06371373769942892,11.369956249600909,1.2231073892870743,0.7929263719679256,conservative compression regime; requires COMSOL verification
+6,50.0,400.0,1.0,0.45,2.5,0.06371373769942892,11.369956249600909,1.2231073892870743,0.7929263719679256,conservative compression regime; requires COMSOL verification
+7,75.0,400.0,1.0,0.45,2.5,0.06371373769942892,11.369956249600909,1.2231073892870743,0.7929263719679256,conservative compression regime; requires COMSOL verification
+8,75.0,400.0,5.0,0.45,2.5,0.06371373769942892,11.369956249600909,1.2231073892870743,0.7929263719679256,conservative compression regime; requires COMSOL verification
+9,50.0,500.0,1.0,0.45,2.5,0.06427064145454976,11.108168736569718,1.2187947850052447,0.7892262335493688,conservative compression regime; requires COMSOL verification
+10,75.0,500.0,5.0,0.45,2.5,0.06427064145454976,11.108168736569718,1.2187947850052447,0.7892262335493688,conservative compression regime; requires COMSOL verification

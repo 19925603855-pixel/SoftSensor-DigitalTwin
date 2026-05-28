@@ -1,0 +1,2 @@
+case_id,E_kPa,thickness_um,pressure_kPa,poisson_ratio,dielectric_constant,max_displacement_um,approx_compression_um,max_von_mises_stress_kPa,max_strain,model_run_status,solver_return_status,limitations
+SINGLE_CASE_API_DEMO,100,300,10,0.45,2.5,53.0494112020,44.7776334005,22.6200991580,not_evaluated,completed,stationary_solve_completed,"Max strain not evaluated in Step 2C; saved model requires manual verification."

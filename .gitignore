@@ -1,0 +1,10 @@
+archive/
+outputs/comsol_runtime/
+*.mph
+*.mph.lock
+*.class
+*.status
+*.recovery
+__pycache__/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,7 @@
+parameter_name,values,n_values,min_value,max_value
+E_kPa,"50, 100, 500, 1000",4,50.0,1000.0
+thickness_um,"100, 300, 500",3,100.0,500.0
+pressure_kPa,"1, 10, 50, 100",4,1.0,100.0
+poisson_ratio,"0.45, 0.48",2,0.45,0.48
+dielectric_constant,"2.5, 4.0",2,2.5,4.0
+total_design_combinations,192,1,192.0,192.0
